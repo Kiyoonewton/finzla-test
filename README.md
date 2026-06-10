@@ -69,7 +69,7 @@ dotnet test
 ## Project Structure
 
 ```
-finzla-assessment/
+finzla-test/
 ├── backend/
 │   ├── SpendGuard.Api/
 │   │   ├── Controllers/
